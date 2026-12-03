@@ -79,8 +79,15 @@
             }
             #donate {
                 margin: 0 6rem;
-            }
+            }            
         }
+        
+        @media (min-width: 992px) {
+            .paired-image {
+                height: 100%;
+                object-fit: cover;
+            }
+        }        
     </style>
     {% if page.stylesheet %}
     <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">
