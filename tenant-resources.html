@@ -5,13 +5,13 @@ description: "Find community resources."
 stylesheet: /assets/css/tenant-resources.css
 ---
 
-<header class="position-relative">
+<header id="tenant-resources-header" class="position-relative">
     <img src="img/tr-header.webp" class="hero-image" alt="">
 
     {% include main-nav.html %}
 
     <div class="position-absolute bottom-0 start-0 w-100">
-        <div class="container p-4 rounded-top-4 tr-header header-text-on-dark">
+        <div id="tenant-resources-header-tab" class="container p-4 rounded-top-4">
             <h1>Tenant Resources by Service Planning Area (SPA)</h1>
             <p class="lead mb-0">
                 Resources are organized by Service Planning Area (SPA)
@@ -52,5 +52,4 @@ stylesheet: /assets/css/tenant-resources.css
     </div>
 </main>
 <script src="js/tenant-resources.js" defer></script>
-
 {% include footer.html %}

@@ -1,0 +1,11 @@
+/* Professional Development */
+#pd-readiness {
+    background:
+        linear-gradient(rgb(0 0 0 / 30%), rgb(0 0 0 / 50%)),
+        url("../../img/pd-readiness.png") center / cover no-repeat;
+    min-height: 25rem;
+    color: var(--mist-blue);
+}
+#pd-readiness h2 {
+    color: var(--ice-blue);
+}

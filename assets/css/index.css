@@ -1,0 +1,55 @@
+/* Homepage */
+header h1#hero-tagline {
+    font-size: clamp(2rem, 5vw, 6rem);
+}
+main#homepage {
+    background-color: var(--mist-blue);
+    --bs-border-color: var(--lagoon-blue);
+
+}
+/* Homepage overview section */
+#home-overview {
+    background-color: var(--cloud-blue);
+
+}
+#home-overview h2 {
+    color: var(--midnight-blue);
+}
+/* Homepage family & children section */
+#home-fc {
+    background-color: var(--mist-blue);
+}
+#home-fc h2,
+#home-fc h3,
+#home-fc a {
+    color: var(--ocean-blue);
+}
+/* Homepage health & housing section */
+#home-hh {
+    background-color: var(--azure-blue);
+    color: var(--cloud-blue);
+}
+#home-hh a {
+    color: inherit;
+}
+#home-hh-heading {
+    color: var(--slate-gray);
+    background-color: var(--mist-blue);
+}
+#home-hh h2 {
+    color: var(--ocean-blue);
+}
+/* Homepage professional development section */
+#home-pd {
+    padding-bottom: 4rem;
+}
+#home-pd h2,
+#home-pd h3,
+#home-pd a {
+    color: var(--teal-blue);
+}
+@media (min-width: 992px) {
+    #home-pd {
+        padding-bottom: 8rem;
+    }     
+}
