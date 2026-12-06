@@ -67,7 +67,8 @@
         }
         #donate h2, #donate p {
             color: var(--midnight-blue);
-        }        
+        } 
+        /* BootStrap lg breakpoint: ≥992px */       
         @media (min-width: 992px) {
             /* Apply pill-shaped corners and bigger donate btn when the navbar expands at the lg breakpoint. */
             #main-navbar {
@@ -79,15 +80,12 @@
             }
             #donate {
                 margin: 0 6rem;
-            }            
-        }
-        
-        @media (min-width: 992px) {
+            }
             .paired-image {
                 height: 100%;
                 object-fit: cover;
             }
-        }        
+        }
     </style>
     {% if page.stylesheet %}
     <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">
