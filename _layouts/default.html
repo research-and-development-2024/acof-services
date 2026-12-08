@@ -36,12 +36,20 @@
             font-style: normal;
         }
         .donate-btn {
-            color: var(--ocean-blue);
-            background-color: var(--mist-blue);
-        }
-        .donate-btn:hover {
-            color: var(--mist-blue);
-            background-color: var(--ocean-blue);
+            /* Default colors from the website palette. */
+            --bs-btn-color: var(--ocean-blue);
+            --bs-btn-bg: var(--mist-blue);
+
+            /* Hover and keyboard focus: swap the palette colors. */
+            --bs-btn-hover-color: var(--mist-blue);
+            --bs-btn-hover-bg: var(--ocean-blue);
+
+            /* Pressed state: keep the swapped colors. */
+            --bs-btn-active-color: var(--mist-blue);
+            --bs-btn-active-bg: var(--ocean-blue);
+
+            /* Focus ring: ocean-blue (#01619C), in Bootstrap's required RGB format. */
+            --bs-btn-focus-shadow-rgb: 1, 97, 156;
         }
         .hero-image {
             display: block;

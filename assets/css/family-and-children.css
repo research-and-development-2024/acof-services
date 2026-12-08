@@ -4,3 +4,44 @@
     background-color: var(--mist-blue);    
     --bs-border-color: var(--lagoon-blue);
 }
+#family-children header h1,
+#family-children header figcaption,
+#fc-developmental h2,
+#fc-intern h2,
+#fc-intern figcaption {
+    color: var(--ocean-blue);
+}
+#main-quote {
+    --bs-border-color: var(--lagoon-blue);
+    background-color: var(--cloud-blue);
+    margin-block: 4rem;
+}
+@media (min-width: 992px) {
+    #main-quote {
+        margin-block: 10rem;
+    }     
+}
+#fc-developmental p {
+    background-color: var(--azure-blue);
+    color: var(--cloud-blue);
+}
+#fc-relationships {
+   background-color: var(--deep-blue); 
+}
+#fc-relationships h2,
+#fc-relationships p {
+    color: var(--cloud-blue);
+}
+#fc-relationships figcaption,
+#fc-relationships h3 {
+    color: var(--lagoon-blue);
+}
+@media (min-width: 992px) {
+    #fc-intern {
+        padding-bottom: 8rem;
+    }     
+}
+#fc-family h2,
+#fc-family h3 {
+    color: var(--teal-blue);
+}
